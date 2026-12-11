@@ -8,7 +8,7 @@ frozen_until: null         # no end date yet: frozen until you change it
 coordinator: on
 merge: auto               # the hive merges once Bugbot, the checks and its review all pass
 install: for d in keeper dashboard agent; do npm --prefix $d ci --ignore-scripts || exit 1; done   # no root package.json; same three packages CI tests
-test: for d in keeper dashboard agent; do npm --prefix $d test || exit 1; done   # runs sealed; the Rust contract stays in CI
+test: for d in keeper dashboard agent; do npm --prefix $d run typecheck --if-present && npm --prefix $d test || exit 1; done   # runs sealed; the Rust contract stays in CI
 golive:                    # every box true before stage: live counts (the go-live checklist pull request)
   acceptance_checks: false
   prod_smoke_tests: false
