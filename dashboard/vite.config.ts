@@ -2,6 +2,8 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
+  // "/" everywhere except the GitHub Pages copy, which is served under /Will-wallet/app/ (scripts/pages/build.mjs).
+  base: process.env.PAGES_BASE || "/",
   plugins: [react()],
   define: { global: "globalThis" },
   server: { port: 5173, host: true },

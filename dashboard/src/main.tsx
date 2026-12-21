@@ -11,15 +11,19 @@ import "./index.css";
 
 // The phone page is an installable app: manifest, icons and an offline shell. Only /pulse opts in, so the
 // dashboard itself is never served stale.
-if (window.location.pathname.startsWith("/pulse")) {
+// "/" normally; "/Will-wallet/app/" on GitHub Pages. Always ends in a slash.
+const BASE = import.meta.env.BASE_URL;
+const onPulse = window.location.pathname.startsWith(`${BASE}pulse`);
+
+if (onPulse) {
   const head = document.head;
   const add = (tag: string, attrs: Record<string, string>) => {
     const el = document.createElement(tag);
     for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
     head.appendChild(el);
   };
-  add("link", { rel: "manifest", href: "/manifest.webmanifest" });
-  add("link", { rel: "apple-touch-icon", href: "/icons/apple-touch-icon.png" });
+  add("link", { rel: "manifest", href: `${BASE}manifest.webmanifest` });
+  add("link", { rel: "apple-touch-icon", href: `${BASE}icons/apple-touch-icon.png` });
   add("meta", { name: "theme-color", content: "#0B0C0F" });
   add("meta", { name: "apple-mobile-web-app-capable", content: "yes" });
   add("meta", { name: "mobile-web-app-capable", content: "yes" });
@@ -27,7 +31,7 @@ if (window.location.pathname.startsWith("/pulse")) {
   add("meta", { name: "apple-mobile-web-app-title", content: "Pulse" });
   document.title = "Pulse · Lastword";
   if ("serviceWorker" in navigator && import.meta.env.PROD) {
-    window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => undefined));
+    window.addEventListener("load", () => navigator.serviceWorker.register(`${BASE}sw.js`, { scope: BASE }).catch(() => undefined));
   }
 }
 
@@ -41,7 +45,7 @@ window.addEventListener("vite:preloadError", (e) => {
   const err = (e as Event & { payload?: unknown }).payload;
   if (/preload CSS/i.test(String((err as Error)?.message ?? err))) e.preventDefault();
 });
-if (window.location.pathname.startsWith("/pulse")) {
+if (onPulse) {
   void import("./pages/Pulse").then(({ default: Pulse }) =>
     root.render(
       <React.StrictMode>
@@ -54,7 +58,7 @@ if (window.location.pathname.startsWith("/pulse")) {
   void Promise.all([import("react-router-dom"), import("./App"), import("./lib/wallet")]).then(([{ BrowserRouter }, { default: App }, { WalletProvider }]) =>
     root.render(
       <React.StrictMode>
-        <BrowserRouter>
+        <BrowserRouter basename={BASE.replace(/\/$/, "") || "/"}>
           <WalletProvider>
             <App />
           </WalletProvider>
