@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en" data-seal3d="on" data-phase="none">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self' https://rpc.testnet.fastnear.com https://rpc.testnet.near.org; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lastword | Your crypto shouldn't die with you.</title>
+<meta name="description" content="Your crypto shouldn't die with you. While you're alive, nothing happens. When you're not, a NEAR contract pays the people you chose, the way you configured it from your will or trust. Testnet build; heirs sign nothing to receive NEAR.">
+<meta name="theme-color" content="#0B0C0F">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://bigbenny1231.github.io/Will-wallet/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Your crypto shouldn't die with you. | Lastword">
+<meta property="og:description" content="While you're alive, nothing happens. When you're not, your vault pays the people you chose. A testnet NEAR contract meant to sit alongside a will or trust.">
+<meta property="og:url" content="https://bigbenny1231.github.io/Will-wallet/">
+<meta property="og:image" content="https://bigbenny1231.github.io/Will-wallet/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Lastword mark and seal beside the line: Your crypto shouldn't die with you. A heartbeat trace flatlines into five settlement steps.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your crypto shouldn't die with you. | Lastword">
+<meta name="twitter:description" content="While you're alive, nothing happens. When you're not, your vault pays the people you chose. A testnet NEAR contract.">
+<meta name="twitter:image" content="https://bigbenny1231.github.io/Will-wallet/assets/og.png">
+<meta name="twitter:image:alt" content="The Lastword seal beside the line: Your crypto shouldn't die with you.">
+<meta name="dmw-build" content="v4">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://rpc.testnet.fastnear.com" crossorigin>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="styles.css?v=1d42c888">
+<noscript><style>.hold-zone, .sound-toggle { display: none; } .ev { color: var(--bone); }</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="light" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Lastword, home">
+      <!-- mark -->
+<svg class="mark" width="24" height="24" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><circle class="r" cx="14" cy="16" r="12.5" stroke="#C8A96A" stroke-width="2"/><circle class="r" cx="14" cy="16" r="9.6" stroke="#C8A96A" stroke-width="0.9"/><path class="t" d="M6 17.5h3.6l1.8-8 2.4 14 1.8-9 1.4 3h6.6" stroke="#3DDC84" stroke-width="2"/><path class="f" d="M23.6 17.5H31" stroke="#EDE7DC" stroke-width="2"/></g></svg>
+<!-- /mark -->
+      <span class="brand-lockup" aria-hidden="true"><span>Lastword</span></span>
+    </a>
+    <svg class="nav-trace" viewBox="0 0 600 24" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path class="nav-trace-base" d="M0 12H600" />
+      <path class="nav-trace-live" pathLength="100" d="M0 12H240l6-7 5 7 4-11 5 20 4-9h10l3-4 4 4H600" />
+    </svg>
+    <nav aria-label="Primary">
+      <ol class="nav-links">
+        <li><a href="#how"><i>01</i>The run</a></li>
+        <li><a href="#live"><i>02</i>Live estate</a></li>
+        <li><a href="#heirs"><i>03</i>For heirs</a></li>
+        <li><a href="#builders"><i>04</i>For builders</a></li>
+        <li><a href="#security"><i>05</i>Security</a></li>
+      </ol>
+    </nav>
+    <span class="nav-status" aria-label="Contract live on NEAR testnet"><i></i>testnet live</span>
+    <button class="sound-toggle" id="sound" type="button" aria-pressed="false" aria-label="Sound: off" title="Sound"><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="sound-label sr-only">Sound: off</span></button>
+    <a class="nav-cta" data-link="dashboard" href="https://bigbenny1231.github.io/Will-wallet/app">Set up a vault<span aria-hidden="true">&rarr;</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="wrap hero-grid">
+    <h1 id="hero-h">Your crypto shouldn&#8217;t die with&nbsp;you.</h1>
+    <p class="hero-sub">While you&#8217;re alive, nothing happens. When you&#8217;re not, your vault pays the people you chose &#8212; on NEAR, Base, Monad and Solana &#8212; the way your will or trust says.</p>
+
+    <div class="hero-stage">
+      <div class="seal-wrap" id="hero-seal">
+        <div class="seal-tilt">
+<!-- seal -->
+<svg class="seal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="seal-title seal-desc" style="--state:#3DDC84">
+  <title id="seal-title">Will seal, vault 0004: alive</title>
+  <desc id="seal-desc">A circular medallion with a double brass ring, the inscription Lastword, vault 0004, alive, around the rim, and a heartbeat trace in the centre that beats every three seconds.</desc>
+  <style>
+    .seal { overflow: visible; }
+    .seal .rim { fill: none; stroke: #C8A96A; }
+    .seal .inscription { font-family: "Inter Tight", "Inter", system-ui, sans-serif; font-weight: 500; font-size: 13px; fill: #C8A96A; letter-spacing: 0.12em; }
+    .seal .inscription .state { fill: var(--state); }
+    .seal .grid { stroke: #C8A96A; stroke-opacity: 0.075; stroke-width: 0.75; }
+    .seal .trace { fill: none; stroke: var(--state); stroke-linecap: round; stroke-linejoin: round; }
+    .seal .trace-base { stroke-width: 1.5; stroke-opacity: 0.42; }
+    .seal .trace-hi { stroke-width: 2.25; stroke-dasharray: 26 174; stroke-dashoffset: 26; animation: seal-sweep var(--beat, 3s) linear infinite; }
+    .seal .glow { transform-origin: 200px 200px; animation: seal-breathe var(--beat, 3s) cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .seal .word { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-size: 34px; fill: #EDE7DC; }
+    .seal .no { font-family: "Inter Tight", "Inter", system-ui, sans-serif; font-weight: 500; font-size: 10px; letter-spacing: 0.2em; fill: #A9A399; }
+    @keyframes seal-sweep {
+      0%   { stroke-dashoffset: 26; }
+      55%  { stroke-dashoffset: -100; }
+      100% { stroke-dashoffset: -100; }
+    }
+    @keyframes seal-breathe {
+      0%   { opacity: 0.45; transform: scale(0.97); }
+      19%  { opacity: 0.5;  transform: scale(0.98); }
+      26%  { opacity: 1;    transform: scale(1.03); }
+      70%  { opacity: 0.5;  transform: scale(0.985); }
+      100% { opacity: 0.45; transform: scale(0.97); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .seal .trace-hi { animation: none; stroke-dasharray: none; stroke-opacity: 0.9; }
+      .seal .glow { animation: none; opacity: 0.7; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="seal-glow-fill" cx="50%" cy="50%" r="50%">
+      <stop offset="0" style="stop-color:var(--state)" stop-opacity="0.22"/>
+      <stop offset="0.62" style="stop-color:var(--state)" stop-opacity="0.07"/>
+      <stop offset="1" style="stop-color:var(--state)" stop-opacity="0"/>
+    </radialGradient>
+    <path id="seal-rim-path" d="M200,200 m-160.5,0 a160.5,160.5 0 1,1 321,0 a160.5,160.5 0 1,1 -321,0"/>
+    <clipPath id="seal-field"><circle cx="200" cy="200" r="145"/></clipPath>
+    <filter id="seal-bloom" x="-10%" y="-60%" width="120%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <circle class="glow" cx="200" cy="200" r="206" fill="url(#seal-glow-fill)"/>
+
+  <circle class="rim" cx="200" cy="200" r="190" stroke-width="1.25"/>
+  <circle class="rim" cx="200" cy="200" r="184.5" stroke-width="0.6"/>
+  <text class="inscription"><textPath href="#seal-rim-path" textLength="1000" lengthAdjust="spacing">LASTWORD &#183; VAULT 0004 &#183; <tspan class="state">ALIVE</tspan> &#183; LASTWORD &#183; VAULT 0004 &#183; <tspan class="state">ALIVE</tspan> &#183;</textPath></text>
+  <circle class="rim" cx="200" cy="200" r="145" stroke-width="0.75"/>
+
+  <g clip-path="url(#seal-field)">
+    <path class="grid" d="M55,140H345M55,160H345M55,180H345M55,200H345M55,220H345M55,240H345M55,260H345M55,120H345M55,280H345M100,55V345M120,55V345M140,55V345M160,55V345M180,55V345M200,55V345M220,55V345M240,55V345M260,55V345M280,55V345M300,55V345"/>
+    <path class="trace trace-base" d="M50,196H118C122,196 125,187 130,187C135,187 138,196 142,196H156L161,204L171,124L181,226L187,196H203C211,196 215,179 226,179C237,179 241,196 249,196H350"/>
+    <path class="trace trace-hi" pathLength="100" filter="url(#seal-bloom)" d="M50,196H118C122,196 125,187 130,187C135,187 138,196 142,196H156L161,204L171,124L181,226L187,196H203C211,196 215,179 226,179C237,179 241,196 249,196H350"/>
+  </g>
+
+  <text class="word" x="200" y="272" text-anchor="middle">Alive</text>
+  <text class="no" x="200" y="296" text-anchor="middle">NO. 0004</text>
+</svg>
+<!-- /seal -->
+        </div>
+        <svg class="hold-ring" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><circle cx="200" cy="200" r="197" pathLength="100" transform="rotate(-90 200 200)"/></svg>
+      </div>
+      <button class="tilt-btn" id="tilt" type="button" hidden>Tilt the seal with your phone</button>
+
+      <div class="hold-zone">
+        <div class="heir-field">
+          <label for="heir-name">Who should it arrive to?</label>
+          <input id="heir-name" name="heir" type="text" placeholder="Sarah" maxlength="18" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-describedby="heir-note">
+          <p class="heir-note" id="heir-note">The name stays in this browser. Nothing is sent.</p>
+        </div>
+        <button class="hold" id="hold" type="button" aria-describedby="hold-help">
+          <span class="hold-fill" aria-hidden="true"></span>
+          <span class="hold-label">Hold to stop your heartbeat</span>
+        </button>
+        <p class="hold-help" id="hold-help">Press and hold for 1.5 seconds, or hold Space. Enter starts it at once. It replays vault 4, recorded on testnet; nothing is sent.</p>
+        <p class="sim-status" id="sim-status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="hero-swap">
+      <div class="hero-copy">
+        <p class="lede">On NEAR the contract pays heirs directly, and they sign nothing to receive it. On Base, Monad and Solana, NEAR&#8217;s network signs each payout for a keeper to relay.</p>
+        <div class="cta-row">
+          <a class="pill" data-link="try" href="https://bigbenny1231.github.io/Will-wallet/app/try">Try it, no wallet</a>
+          <a class="link" data-link="dashboard" href="https://bigbenny1231.github.io/Will-wallet/app">Set up a vault</a>
+          <a class="link" href="#demo">Watch the demo, 2:48</a>
+        </div>
+        <p class="fine">Open source. Runs on NEAR testnet. Not a will; meant to sit alongside one.</p>
+      </div>
+
+      <div class="sim" id="sim" aria-labelledby="sim-h">
+        <p class="sim-h" id="sim-h">Vault 4, as it settled on testnet on Nov 14 2026. Each line links to its transaction.</p>
+        <ol class="sim-rows">
+          <li><span class="sim-n">I</span><span class="sim-what">Heirs paid on NEAR<span class="sim-detail">Sarah 60 %, Ben 40 %</span></span><code class="sim-hash"></code></li>
+          <li><span class="sim-n">II</span><span class="sim-what">Pulse and agent keys deleted<span class="sim-detail">Including the phone&#8217;s</span></span><code class="sim-hash"></code></li>
+          <li><span class="sim-n">III</span><span class="sim-what">Base, Monad, Solana signed<span class="sim-detail">By NEAR&#8217;s MPC network, for a keeper to relay</span></span><code class="sim-hash"></code></li>
+          <li><span class="sim-n">IV</span><span class="sim-what">Estate DAO proposal<span class="sim-detail">Vault 4 named no DAO, so it was skipped</span></span><code class="sim-hash"></code></li>
+          <li><span class="sim-n">V</span><span class="sim-what">Will NFT to Sarah<span class="sim-detail">Who can claim what is left in the vault</span></span><code class="sim-hash"></code></li>
+        </ol>
+        <p class="sim-end">That was vault 4&#8217;s settlement, replayed. <a href="#how">The whole run is below.</a> <button class="replay" id="replay" type="button">Replay</button></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust" aria-label="What this is">
+  <ul class="wrap trust-list">
+    <li><strong>Open source</strong><span>MIT licence, every line on GitHub</span></li>
+    <li><strong>Tested</strong><span>Contract, keeper, dashboard and agent; <code>make test</code> runs them all</span></li>
+    <li><strong>Findings fixed</strong><span>Every Critical and High review finding, each contract fix with a named regression test</span></li>
+    <li><strong>On NEAR testnet</strong><span>Not a will. Meant to sit alongside one</span></li>
+  </ul>
+</section>
+
+<section class="story" id="how" aria-labelledby="how-h">
+  <div class="wrap story-head">
+    <h2 id="how-h">Vault 4, as it happened.</h2>
+    <p>14 November 2026, 19:06 to 19:18 UTC, on NEAR testnet, on the live contract <span class="mono">dmw-26a506.testnet</span>. Scroll and the line is drawn in the order it happened, spaced by the time between events. Every transaction link below goes to the chain; times are from the recording run&#8217;s logs, within a second or two of the block, and the warning is when the keeper saw it.</p>
+  </div>
+  <div class="wrap story-grid">
+    <div class="story-clock" aria-hidden="true">
+      <div class="clock-inner">
+        <div class="clock-seal">
+<!-- seal2 -->
+<svg class="seal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" aria-hidden="true" focusable="false" style="--state:#3DDC84">
+  <title id="seal-title-s">Will seal, vault 0004: alive</title>
+  <desc id="seal-desc-s">A circular medallion with a double brass ring, the inscription Lastword, vault 0004, alive, around the rim, and a heartbeat trace in the centre that beats every three seconds.</desc>
+  <style>
+    .seal { overflow: visible; }
+    .seal .rim { fill: none; stroke: #C8A96A; }
+    .seal .inscription { font-family: "Inter Tight", "Inter", system-ui, sans-serif; font-weight: 500; font-size: 13px; fill: #C8A96A; letter-spacing: 0.12em; }
+    .seal .inscription .state { fill: var(--state); }
+    .seal .grid { stroke: #C8A96A; stroke-opacity: 0.075; stroke-width: 0.75; }
+    .seal .trace { fill: none; stroke: var(--state); stroke-linecap: round; stroke-linejoin: round; }
+    .seal .trace-base { stroke-width: 1.5; stroke-opacity: 0.42; }
+    .seal .trace-hi { stroke-width: 2.25; stroke-dasharray: 26 174; stroke-dashoffset: 26; animation: seal-sweep var(--beat, 3s) linear infinite; }
+    .seal .glow { transform-origin: 200px 200px; animation: seal-breathe var(--beat, 3s) cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .seal .word { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-size: 34px; fill: #EDE7DC; }
+    .seal .no { font-family: "Inter Tight", "Inter", system-ui, sans-serif; font-weight: 500; font-size: 10px; letter-spacing: 0.2em; fill: #A9A399; }
+    @keyframes seal-sweep {
+      0%   { stroke-dashoffset: 26; }
+      55%  { stroke-dashoffset: -100; }
+      100% { stroke-dashoffset: -100; }
+    }
+    @keyframes seal-breathe {
+      0%   { opacity: 0.45; transform: scale(0.97); }
+      19%  { opacity: 0.5;  transform: scale(0.98); }
+      26%  { opacity: 1;    transform: scale(1.03); }
+      70%  { opacity: 0.5;  transform: scale(0.985); }
+      100% { opacity: 0.45; transform: scale(0.97); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .seal .trace-hi { animation: none; stroke-dasharray: none; stroke-opacity: 0.9; }
+      .seal .glow { animation: none; opacity: 0.7; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="seal-glow-fill-s" cx="50%" cy="50%" r="50%">
+      <stop offset="0" style="stop-color:var(--state)" stop-opacity="0.22"/>
+      <stop offset="0.62" style="stop-color:var(--state)" stop-opacity="0.07"/>
+      <stop offset="1" style="stop-color:var(--state)" stop-opacity="0"/>
+    </radialGradient>
+    <path id="seal-rim-path-s" d="M200,200 m-160.5,0 a160.5,160.5 0 1,1 321,0 a160.5,160.5 0 1,1 -321,0"/>
+    <clipPath id="seal-field-s"><circle cx="200" cy="200" r="145"/></clipPath>
+    <filter id="seal-bloom-s" x="-10%" y="-60%" width="120%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <circle class="glow" cx="200" cy="200" r="206" fill="url(#seal-glow-fill-s)"/>
+
+  <circle class="rim" cx="200" cy="200" r="190" stroke-width="1.25"/>
+  <circle class="rim" cx="200" cy="200" r="184.5" stroke-width="0.6"/>
+  <text class="inscription"><textPath href="#seal-rim-path-s" textLength="1000" lengthAdjust="spacing">LASTWORD &#183; VAULT 0004 &#183; <tspan class="state">ALIVE</tspan> &#183; LASTWORD &#183; VAULT 0004 &#183; <tspan class="state">ALIVE</tspan> &#183;</textPath></text>
+  <circle class="rim" cx="200" cy="200" r="145" stroke-width="0.75"/>
+
+  <g clip-path="url(#seal-field-s)">
+    <path class="grid" d="M55,140H345M55,160H345M55,180H345M55,200H345M55,220H345M55,240H345M55,260H345M55,120H345M55,280H345M100,55V345M120,55V345M140,55V345M160,55V345M180,55V345M200,55V345M220,55V345M240,55V345M260,55V345M280,55V345M300,55V345"/>
+    <path class="trace trace-base" d="M50,196H118C122,196 125,187 130,187C135,187 138,196 142,196H156L161,204L171,124L181,226L187,196H203C211,196 215,179 226,179C237,179 241,196 249,196H350"/>
+    <path class="trace trace-hi" pathLength="100" filter="url(#seal-bloom-s)" d="M50,196H118C122,196 125,187 130,187C135,187 138,196 142,196H156L161,204L171,124L181,226L187,196H203C211,196 215,179 226,179C237,179 241,196 249,196H350"/>
+  </g>
+
+  <text class="word" x="200" y="272" text-anchor="middle">Alive</text>
+  <text class="no" x="200" y="296" text-anchor="middle">NO. 0004</text>
+</svg>
+<!-- /seal2 -->
+        </div>
+        <div class="clock-read">
+          <p class="clock-word" data-clock="word">Alive</p>
+          <p class="clock-time" data-clock="time">19:06:25</p>
+          <p class="clock-meta">UTC, vault 4</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="track" id="track">
+      <svg class="spine" id="spine" aria-hidden="true" focusable="false"></svg>
+      <ol class="events" aria-label="Vault 4 timeline">
+        <li class="ev ev-act" data-t="1794683183409" data-phase="alive">
+          <h3 class="kin" data-kin="alive">I. Alive</h3>
+          <p class="ev-lede">While you are alive, nothing happens.</p>
+          <p>The owner&#8217;s phone holds a pulse key that can only say they are still here. It beat about every 20 seconds. The vault&#8217;s agent kept paying invoices inside its limits.</p>
+        </li>
+        <li class="ev ev-beat" data-t="1794683185940"><time>19:06:25</time><span>Heartbeat, signed on the phone</span></li>
+        <li class="ev ev-beat" data-t="1794683207379"><time>19:06:47</time><span>Heartbeat</span></li>
+        <li class="ev ev-beat" data-t="1794683229325"><time>19:07:09</time><span>Heartbeat</span></li>
+        <li class="ev ev-chip ok" data-t="1794683241136"><time>19:07:20</time><span class="chip">agent paid 0.12 NEAR &#183; allowed</span><span class="ev-sub">Invoice INV-2041, to the allowlisted API account. <a href="https://testnet.nearblocks.io/txns/7hk3xW55WPHuFNKVVDuSRqLMvxLsHwahM87iUqdGpYtX">tx<span class="sr-only">: agent paid 0.12 NEAR on nearblocks</span></a></span></li>
+        <li class="ev ev-chip ok" data-t="1794683244339"><time>19:07:24</time><span class="chip">agent paid 0.08 NEAR &#183; allowed</span><span class="ev-sub">Invoice INV-2042. <a href="https://testnet.nearblocks.io/txns/BMPMnGP2HChx1bPMC3qwZFSTfmuKGHo3mzBUmMCNcM6A">tx<span class="sr-only">: agent paid 0.08 NEAR on nearblocks</span></a></span></li>
+        <li class="ev ev-chip no" data-t="1794683244539"><time>19:07:24</time><span class="chip">agent tried 2.45 NEAR &#183; refused</span><span class="ev-sub">The scripted agent obeyed a planted message to pay <span class="mono">stranger.testnet</span>. Its wallet refused to sign; no transaction exists.</span></li>
+        <li class="ev ev-beat" data-t="1794683250643"><time>19:07:30</time><span>Heartbeat</span></li>
+        <li class="ev ev-chip no" data-t="1794683251145"><time>19:07:30</time><span class="chip">agent tried 2.25 NEAR &#183; denied</span><span class="ev-sub">Run again with the wallet&#8217;s checks switched off. The contract refused it, <span class="mono">receiver_not_allowlisted</span>, and logged it. <a href="https://testnet.nearblocks.io/txns/4HAMVHkzUb2QvgEP2zSZyH8vqBD9KvhtmtyJrrBUpSta">tx<span class="sr-only">: agent payment denied on nearblocks</span></a></span></li>
+        <li class="ev ev-beat" data-t="1794683272270"><time>19:07:51</time><span>Heartbeat</span></li>
+        <li class="ev ev-note" data-t="1794683277476"><time>19:07:57</time><span>The guardian paused the vault</span><span class="ev-sub">One pause per cycle, capped at 10 minutes. It moved the deadline from 19:09:51 to 19:17:56.</span></li>
+        <li class="ev ev-beat" data-t="1794683293919"><time>19:08:13</time><span>Heartbeat</span></li>
+        <li class="ev ev-beat ev-last" data-t="1794683315832"><time>19:08:35</time><span>The last heartbeat</span></li>
+
+        <li class="ev ev-act" data-t="1794683317021" data-phase="silence">
+          <h3 class="kin" data-kin="silence">II. Silence</h3>
+          <p class="ev-lede">When the beats stop, the vault waits.</p>
+          <p>Vault 4 waited two missed 60-second beats, one to turn amber and one of grace, and the guardian&#8217;s pause on top. Yours can wait years. Only when the grace runs out can anyone start settlement.</p>
+        </li>
+        <li class="ev ev-note" data-t="1794683318994"><time>19:08:38</time><span>Hold to stop, on the phone</span></li>
+        <li class="ev ev-warn" data-t="1794683378689" data-state="warn"><time>19:09:38</time><span>Warning. The seal turns amber</span></li>
+        <li class="ev ev-trigger" data-t="1794683880638" data-state="dead"><time>19:18:00</time><span>A keeper pokes it. Triggered</span><span class="ev-sub">Anyone can. This one is the contract&#8217;s standing keeper, and it earned the 0.05 NEAR bounty. <a href="https://testnet.nearblocks.io/txns/HLycj9dmZqUxYAp2kJsuSr1oHR7gwZShaNYvJ947PtwB">tx<span class="sr-only">: keeper poke on nearblocks</span></a></span></li>
+
+        <li class="ev ev-act" data-t="1794683881279" data-phase="settle">
+          <h3 class="kin" data-kin="settle">III. Settlement</h3>
+          <p class="ev-lede">When you are not, this executes.</p>
+          <p>Five steps, in order, each a NEAR transaction anyone can push forward.</p>
+        </li>
+        <li class="ev ev-tick" data-t="1794683884137"><time>19:18:03</time><span><b class="tick-n">I</b>Heirs paid on NEAR</span><span class="ev-sub">Sarah 60 %, Ben 40 %. <a href="https://testnet.nearblocks.io/txns/5zsdXzzkGMo1Uk4uGGrn9cMRy5JDJiXxACWNtw5e6SBN">tx<span class="sr-only">: step I on nearblocks</span></a></span></li>
+        <li class="ev ev-tick" data-t="1794683887143"><time>19:18:07</time><span><b class="tick-n">II</b>Pulse and agent keys deleted</span><span class="ev-sub">Including the phone&#8217;s. <a href="https://testnet.nearblocks.io/txns/2r8LFJZ6Lcjui5mGC25tpQHaoSUipkQrtdeEHXD1zGYn">tx<span class="sr-only">: step II on nearblocks</span></a></span></li>
+        <li class="ev ev-tick" data-t="1794683902423"><time>19:18:22</time><span><b class="tick-n">III</b>Base, Monad and Solana paid</span><span class="ev-sub">By NEAR&#8217;s MPC network, at 19:18:22, 19:18:33 and 19:18:46. The keeper relayed each one and all three landed: <a href="https://sepolia.basescan.org/tx/0x9eef8be2d052c2bcb8b0d369cc878bc3fae65b05bec500722f6365157e352ea0">Base<span class="sr-only"> payout on Basescan</span></a>, <a href="https://testnet.monadexplorer.com/tx/0x49485735526a6ea2e18991f1478ca86ad80c42c984024654b4cf4e44df2c9f94">Monad<span class="sr-only"> payout on the Monad explorer</span></a>, <a href="https://explorer.solana.com/tx/Qbkw2phdwUtmGBmyvEa2srcUGgfZHAB6gzw9wfwSieJbkjCmBXhKdBfQDRBT6pvYnuo87kKEXCwwiRtN99Mk1jH?cluster=devnet">Solana<span class="sr-only"> payout on the Solana explorer</span></a>. Signatures: <a href="https://testnet.nearblocks.io/txns/Bzj6tt6WMXLqixgeG8XRUyNbgoLuNrKE56p5qFaZCKia">Base<span class="sr-only"> payout signature on nearblocks</span></a>, <a href="https://testnet.nearblocks.io/txns/eZgHL8eizvMSy71NEuc4jnqjVEYU9FXare3FspMyu9f">Monad<span class="sr-only"> payout signature on nearblocks</span></a>, <a href="https://testnet.nearblocks.io/txns/2fTnjFas56ncoAvGhLYW99jqtmF6NCuTB5YNwnVu2ZPJ">Solana<span class="sr-only"> payout signature on nearblocks</span></a></span></li>
+        <li class="ev ev-tick" data-t="1794683932712"><time>19:18:52</time><span><b class="tick-n">IV</b>Estate DAO proposal</span><span class="ev-sub">Vault 4 named no DAO, so the step was skipped. <a href="https://testnet.nearblocks.io/txns/DiYmMdA9bREw3fkcq5fYrtmbmZiSwZaKRkKcW1yZpCKR">tx<span class="sr-only">: step IV on nearblocks</span></a></span></li>
+        <li class="ev ev-tick ev-final" data-t="1794683936220" data-state="still"><time>19:18:56</time><span><b class="tick-n">V</b>Will NFT to Sarah</span><span class="ev-sub"><span class="mono">dmw-demo-sarah-67d7.testnet</span> can claim the 0.1 NEAR left in the vault. <a href="https://testnet.nearblocks.io/txns/uGLuiJ7rNBzaDBqvfenHRXYWsZkHSfoQkAmzebPRMDP">tx<span class="sr-only">: step V on nearblocks</span></a></span></li>
+        <li class="ev ev-end" data-t="1794683937592"><p class="settled-line">Settled. Left to Sarah.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="tryit" id="try" aria-labelledby="try-h">
+  <div class="wrap try-grid">
+    <div class="try-head">
+      <h2 id="try-h">Now run one yourself.</h2>
+      <p>Three minutes, no wallet. Your browser makes a throwaway account on NEAR testnet and opens a real vault with a 30-second heartbeat.</p>
+    </div>
+    <ol class="try-acts">
+      <li><span class="try-n">I</span><span><strong>Alive.</strong> The page beats with a pulse key. Your agent pays an invoice, then obeys a planted message and is refused by the contract.</span></li>
+      <li><span class="try-n">II</span><span><strong>Silence.</strong> You hold to stop. Two missed beats later, about a minute, anyone may poke the vault.</span></li>
+      <li><span class="try-n">III</span><span><strong>Settlement.</strong> Five steps in six transactions: heirs paid, keys deleted, Base and Solana payouts signed by NEAR&#8217;s MPC network, the estate DAO step skipped, the Will NFT handed over.</span></li>
+    </ol>
+    <p class="try-cta">
+      <a class="pill" data-link="try" href="https://bigbenny1231.github.io/Will-wallet/app/try">Begin a guest run</a>
+      <span class="try-fine">Testnet funds from the public faucet. Nothing has value; the keys stay in your browser.</span>
+    </p>
+  </div>
+</section>
+
+<section class="estate" id="live" aria-labelledby="live-h">
+  <div class="wrap">
+    <header class="estate-head">
+      <h2 id="live-h">One estate, read live.</h2>
+      <p>Vault 1 on <code>dmw-26a506.testnet</code>, read from the chain while this page is open. Select any part to see what it holds. <span class="live-when" id="live-when">Reading the chain&#8230;</span></p>
+    </header>
+
+    <div class="graph" id="graph" aria-busy="true">
+      <svg class="graph-edges" id="graph-edges" aria-hidden="true" focusable="false"></svg>
+      <div class="graph-nodes" id="graph-nodes" role="group" aria-label="Vault 1 and where it pays at settlement"></div>
+      <p class="graph-label"><span class="live-dot" aria-hidden="true"></span>Live from NEAR testnet &#183; vault 1</p>
+    </div>
+    <div class="graph-detail" id="graph-detail" aria-live="polite"></div>
+    <p class="live-fail" id="live-fail" hidden>NEAR testnet did not answer just now, so nothing live is shown. The contract is <code>dmw-26a506.testnet</code>; <a class="link" href="https://testnet.nearblocks.io/address/dmw-26a506.testnet">read it on nearblocks</a> or reload to try again.</p>
+
+    <div class="live-grid" id="live-grid" aria-busy="true">
+      <div class="live-cell">
+        <h3 class="live-k">Vaults on the contract</h3>
+        <p class="live-num" data-live="supply">&#160;</p>
+        <p class="live-sub">Will NFTs minted, test vaults included.</p>
+      </div>
+      <div class="live-cell">
+        <h3 class="live-k">Vault 1, kept alive</h3>
+        <dl class="live-facts">
+          <div><dt>Last heartbeat</dt><dd data-live="v6-beat">&#160;</dd></div>
+          <div><dt>Turns amber</dt><dd data-live="v6-warn">&#160;</dd></div>
+          <div><dt>Interval</dt><dd data-live="v6-int">&#160;</dd></div>
+        </dl>
+        <a class="link" data-link="vault6" href="https://bigbenny1231.github.io/Will-wallet/app/vault/1">Open vault 1 in the app</a>
+      </div>
+      <div class="live-cell live-settled">
+        <h3 class="live-k">Vault 4, the run above, read now</h3>
+        <p class="live-state" data-live="v17-state">&#160;</p>
+        <ol class="live-steps" data-live="v17-steps"></ol>
+        <a class="link" href="https://testnet.nearblocks.io/address/dmw-26a506.testnet">The contract on nearblocks</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="demo" id="demo" aria-labelledby="demo-h">
+  <div class="wrap demo-grid">
+    <div class="demo-head">
+      <h2 id="demo-h">Watch a vault settle.</h2>
+      <p>The same run of vault 4, on camera. Recorded from one real run on NEAR testnet, with idle stretches sped up and marked; nothing else is cut, and the edit is described in the repo&#8217;s <span class="mono">docs/video</span>.</p>
+    </div>
+    <figure class="player">
+      <div class="player-frame">
+        <video id="demo-video" preload="none" playsinline width="1280" height="720" poster="assets/poster-v4.jpg" aria-describedby="demo-cap">
+          <source src="assets/demo-v4-720p.mp4" type="video/mp4">
+          <p>Your browser cannot play this video. The demo is linked from the <a href="https://github.com/bigbenny1231/will-wallet#readme">docs</a>.</p>
+        </video>
+        <button class="play" type="button" aria-controls="demo-video">
+          <span>Play the demo</span>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="none" stroke="currentColor" stroke-width="1"/><path d="M26 21.5v21l17-10.5z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <figcaption id="demo-cap">2 minutes 48 seconds, silent, captions burned in. Vault 4 on <span class="mono">dmw-26a506.testnet</span>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="quiz" id="would-it-arrive" aria-labelledby="quiz-h">
+  <div class="wrap quiz-grid">
+    <header class="quiz-head">
+      <h2 id="quiz-h">Would your crypto arrive?</h2>
+      <p>Four questions, one tap each. Your answers stay in this page.</p>
+    </header>
+    <form class="quiz-form" id="quiz" novalidate>
+      <fieldset>
+        <legend>Where are your keys?</legend>
+        <div class="opts">
+          <label><input type="radio" name="keys" value="hardware"><span>A hardware wallet</span></label>
+          <label><input type="radio" name="keys" value="paper"><span>A seed phrase on paper</span></label>
+          <label><input type="radio" name="keys" value="exchange"><span>An exchange account</span></label>
+          <label><input type="radio" name="keys" value="head"><span>Only in my head</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Does anyone else know?</legend>
+        <div class="opts">
+          <label><input type="radio" name="know" value="written"><span>Yes, with written steps</span></label>
+          <label><input type="radio" name="know" value="exists"><span>They know it exists</span></label>
+          <label><input type="radio" name="know" value="none"><span>No one</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Do you run an agent or bot with funds?</legend>
+        <div class="opts">
+          <label><input type="radio" name="agent" value="no"><span>No</span></label>
+          <label><input type="radio" name="agent" value="limits"><span>Yes, with spending limits</span></label>
+          <label><input type="radio" name="agent" value="full"><span>Yes, with a full key</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>How many chains hold your crypto?</legend>
+        <div class="opts">
+          <label><input type="radio" name="chains" value="1"><span>One</span></label>
+          <label><input type="radio" name="chains" value="3"><span>Two or three</span></label>
+          <label><input type="radio" name="chains" value="5"><span>Four or more</span></label>
+        </div>
+      </fieldset>
+    </form>
+    <div class="verdict" id="verdict" aria-live="polite">
+      <p class="verdict-wait" id="verdict-wait">Answer all four to see where you stand. <span id="quiz-count">0 of 4 answered.</span></p>
+      <div class="verdict-card" id="verdict-card" hidden>
+        <p class="verdict-head" id="verdict-head"></p>
+        <ul class="verdict-lines" id="verdict-lines"></ul>
+        <p class="verdict-note">A rough estimate from four answers, not advice.</p>
+        <canvas class="verdict-canvas" id="verdict-canvas" width="1200" height="630" aria-hidden="true"></canvas>
+        <div class="verdict-actions">
+          <button class="btn" id="download-card" type="button">Download card</button>
+          <button class="btn btn-quiet" id="copy-result" type="button">Copy result</button>
+          <span class="copy-status" id="copy-status" role="status"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="builders" id="builders" aria-labelledby="builders-h">
+  <div class="wrap builders-grid">
+    <div class="builders-copy">
+      <h2 id="builders-h">Give your agent a key that can do one thing.</h2>
+      <p>The vault adds a function-call key scoped to <code>agent_pay</code>. The contract checks your policy on every call, NEAR refuses anything else the key signs, and settlement deletes it.</p>
+      <figure class="code">
+        <figcaption>The shape of the calls. The real scripts are in <span class="mono">agent/</span> and <span class="mono">scripts/</span>.</figcaption>
+<pre tabindex="0" aria-label="Agent key setup, five lines"><code><span class="c-k">owner</span>.call(dmw, <span class="c-s">'add_agent_key'</span>, { token_id, public_key })  <span class="c-c">// a key that may call only agent_pay</span>
+<span class="c-k">owner</span>.call(dmw, <span class="c-s">'set_policy'</span>, { token_id, policy: { per_tx_max, daily_max, allowlist } })
+<span class="c-k">agent</span>.call(dmw, <span class="c-s">'agent_pay'</span>, { token_id, receiver_id: <span class="c-s">'api.testnet'</span>, amount })       <span class="c-c">// allowed</span>
+<span class="c-k">agent</span>.call(dmw, <span class="c-s">'agent_pay'</span>, { token_id, receiver_id: <span class="c-s">'stranger.testnet'</span>, amount })  <span class="c-c">// denied, logged</span>
+<span class="c-k">agent</span>.transfer(<span class="c-s">'stranger.testnet'</span>, <span class="c-n">1</span>)  <span class="c-c">// refused by the node: RequiresFullAccess</span></code></pre>
+      </figure>
+      <p class="builders-run"><span>Run it: <code>make demo</code></span> <span>Seven scripted attacks, offline: <code>make attacks</code></span> <a class="link" href="https://github.com/bigbenny1231/will-wallet">Read the code on GitHub</a></p>
+    </div>
+
+    <aside class="phone" aria-labelledby="phone-h">
+      <div class="phone-qr">
+<!-- qr -->
+<svg class="qr" viewBox="0 0 41 41" shape-rendering="crispEdges" aria-hidden="true"><rect width="41" height="41" fill="#EDE7DC"/><path fill="#0B0C0F" d="M4 4h7v1h-7zM12 4h1v1h-1zM14 4h3v1h-3zM18 4h5v1h-5zM27 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h2v1h-2zM20 5h2v1h-2zM23 5h2v1h-2zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM13 6h1v1h-1zM17 6h1v1h-1zM19 6h2v1h-2zM23 6h6v1h-6zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM14 7h1v1h-1zM18 7h1v1h-1zM21 7h3v1h-3zM27 7h2v1h-2zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h3v1h-3zM16 8h1v1h-1zM18 8h1v1h-1zM22 8h6v1h-6zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h2v1h-2zM15 9h2v1h-2zM20 9h2v1h-2zM23 9h1v1h-1zM25 9h2v1h-2zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h5v1h-5zM18 11h5v1h-5zM24 11h4v1h-4zM4 12h1v1h-1zM8 12h1v1h-1zM10 12h3v1h-3zM14 12h1v1h-1zM18 12h1v1h-1zM21 12h1v1h-1zM23 12h4v1h-4zM28 12h6v1h-6zM36 12h1v1h-1zM4 13h2v1h-2zM9 13h1v1h-1zM14 13h2v1h-2zM17 13h4v1h-4zM22 13h1v1h-1zM24 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM33 13h3v1h-3zM5 14h1v1h-1zM7 14h1v1h-1zM10 14h2v1h-2zM16 14h1v1h-1zM19 14h3v1h-3zM24 14h4v1h-4zM29 14h2v1h-2zM33 14h1v1h-1zM35 14h1v1h-1zM4 15h1v1h-1zM6 15h4v1h-4zM12 15h1v1h-1zM15 15h2v1h-2zM18 15h1v1h-1zM21 15h2v1h-2zM25 15h2v1h-2zM35 15h1v1h-1zM4 16h2v1h-2zM9 16h2v1h-2zM12 16h1v1h-1zM15 16h1v1h-1zM17 16h3v1h-3zM22 16h4v1h-4zM28 16h1v1h-1zM30 16h1v1h-1zM32 16h2v1h-2zM35 16h1v1h-1zM9 17h1v1h-1zM13 17h4v1h-4zM20 17h2v1h-2zM25 17h1v1h-1zM27 17h1v1h-1zM29 17h1v1h-1zM31 17h1v1h-1zM33 17h1v1h-1zM4 18h3v1h-3zM8 18h1v1h-1zM10 18h1v1h-1zM13 18h2v1h-2zM18 18h1v1h-1zM20 18h2v1h-2zM24 18h1v1h-1zM27 18h4v1h-4zM32 18h2v1h-2zM35 18h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM13 19h1v1h-1zM16 19h3v1h-3zM21 19h3v1h-3zM25 19h2v1h-2zM28 19h5v1h-5zM4 20h1v1h-1zM9 20h2v1h-2zM13 20h1v1h-1zM16 20h4v1h-4zM21 20h1v1h-1zM23 20h1v1h-1zM25 20h4v1h-4zM30 20h1v1h-1zM32 20h1v1h-1zM35 20h1v1h-1zM5 21h1v1h-1zM7 21h1v1h-1zM14 21h1v1h-1zM16 21h1v1h-1zM18 21h2v1h-2zM21 21h1v1h-1zM24 21h4v1h-4zM29 21h1v1h-1zM33 21h3v1h-3zM4 22h4v1h-4zM10 22h1v1h-1zM12 22h6v1h-6zM19 22h2v1h-2zM22 22h1v1h-1zM24 22h1v1h-1zM27 22h5v1h-5zM33 22h1v1h-1zM35 22h1v1h-1zM5 23h1v1h-1zM7 23h1v1h-1zM9 23h1v1h-1zM11 23h3v1h-3zM15 23h1v1h-1zM20 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM28 23h1v1h-1zM31 23h1v1h-1zM35 23h2v1h-2zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM17 24h1v1h-1zM20 24h1v1h-1zM23 24h1v1h-1zM25 24h2v1h-2zM28 24h1v1h-1zM30 24h1v1h-1zM32 24h2v1h-2zM36 24h1v1h-1zM4 25h4v1h-4zM11 25h2v1h-2zM17 25h2v1h-2zM22 25h1v1h-1zM25 25h5v1h-5zM31 25h1v1h-1zM33 25h1v1h-1zM35 25h1v1h-1zM7 26h4v1h-4zM12 26h2v1h-2zM16 26h1v1h-1zM18 26h2v1h-2zM21 26h2v1h-2zM25 26h3v1h-3zM33 26h1v1h-1zM35 26h1v1h-1zM6 27h3v1h-3zM12 27h2v1h-2zM15 27h7v1h-7zM24 27h2v1h-2zM27 27h2v1h-2zM30 27h1v1h-1zM32 27h2v1h-2zM4 28h4v1h-4zM10 28h1v1h-1zM21 28h1v1h-1zM25 28h1v1h-1zM28 28h5v1h-5zM36 28h1v1h-1zM12 29h3v1h-3zM19 29h2v1h-2zM22 29h1v1h-1zM24 29h1v1h-1zM26 29h1v1h-1zM28 29h1v1h-1zM32 29h1v1h-1zM34 29h1v1h-1zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h2v1h-2zM15 30h3v1h-3zM19 30h1v1h-1zM21 30h1v1h-1zM25 30h2v1h-2zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h2v1h-2zM35 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM15 31h3v1h-3zM19 31h1v1h-1zM21 31h3v1h-3zM25 31h2v1h-2zM28 31h1v1h-1zM32 31h1v1h-1zM35 31h2v1h-2zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h1v1h-1zM18 32h1v1h-1zM22 32h5v1h-5zM28 32h6v1h-6zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM14 33h3v1h-3zM20 33h2v1h-2zM26 33h3v1h-3zM30 33h4v1h-4zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM13 34h3v1h-3zM17 34h2v1h-2zM20 34h2v1h-2zM24 34h5v1h-5zM30 34h3v1h-3zM4 35h1v1h-1zM10 35h1v1h-1zM13 35h4v1h-4zM18 35h1v1h-1zM21 35h1v1h-1zM24 35h2v1h-2zM28 35h2v1h-2zM4 36h7v1h-7zM12 36h1v1h-1zM14 36h1v1h-1zM16 36h2v1h-2zM19 36h3v1h-3zM23 36h1v1h-1zM25 36h1v1h-1zM27 36h2v1h-2zM30 36h1v1h-1zM33 36h1v1h-1zM36 36h1v1h-1z"/></svg>
+<!-- /qr -->
+      </div>
+      <div class="phone-copy">
+        <h3 id="phone-h">Try the pulse on your phone.</h3>
+        <p>Scan to open the pulse page. It beats for a vault once you pair it from that vault&#8217;s keys panel, with Pair a phone.</p>
+        <p class="phone-url"><a class="link" href="https://bigbenny1231.github.io/Will-wallet/app/pulse">bigbenny1231.github.io/Will-wallet/app/pulse</a></p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="heirs" id="heirs" aria-labelledby="heirs-h">
+  <div class="wrap heirs-grid">
+    <h2 id="heirs-h">Were you named as an heir?</h2>
+    <div class="heirs-body">
+      <p>Your share of NEAR is sent to your account at settlement; you sign nothing to receive it. Connect the NEAR account you were named under and the heir page lists each vault that names it, what is set aside, and what has arrived.</p>
+      <p class="heirs-actions"><a class="pill pill-ink" data-link="heir" href="https://bigbenny1231.github.io/Will-wallet/app/heir">See what was left to you</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="security" id="security" aria-labelledby="security-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="security-h">The security model, in plain words.</h2>
+      <p>Every key does one thing, and none can change who gets what. The contract account has no full-access key, so nobody, its authors included, can change its code.</p>
+    </div>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Security model table">
+      <table class="ledger">
+        <thead>
+          <tr><th scope="col">Who</th><th scope="col">Can</th><th scope="col">Cannot</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">The pulse key</th>
+            <td>Send a heartbeat.</td>
+            <td>Move funds, change heirs, or read anything private.</td>
+          </tr>
+          <tr>
+            <th scope="row">The agent key</th>
+            <td>Call <code>agent_pay</code> within the spending policy you set. If you run an AI agent, this is its key.</td>
+            <td>Pay a receiver outside the allowlist, or exceed the per-payment and daily limits.</td>
+          </tr>
+          <tr>
+            <th scope="row">The contract</th>
+            <td>Hold the plan. At settlement, pay heirs, delete the pulse and agent keys, then request an MPC signature for each foreign-chain payout.</td>
+            <td>Move assets outside the configured plan, as deployed.</td>
+          </tr>
+          <tr>
+            <th scope="row">A keeper <span class="aside">anyone can be one</span></th>
+            <td>Supply the fees, gas limit and Solana blockhash settlement needs. The contract sets the nonce.</td>
+            <td>Change who gets what.</td>
+          </tr>
+          <tr>
+            <th scope="row">A thief with your phone</th>
+            <td>Send heartbeats, which only say you are still here. That can postpone settlement until you remove the key.</td>
+            <td>Move funds or change heirs. The phone holds only a pulse key.</td>
+          </tr>
+          <tr>
+            <th scope="row">Us, who built it</th>
+            <td>Nothing the rows above do not allow. The contract account has no full-access key; the <a class="link" href="https://github.com/bigbenny1231/will-wallet/blob/master/docs/LIVE_CONTRACT.md">lock transaction</a> is on record.</td>
+            <td>Change the code, or move a vault&#8217;s funds outside the plan.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="attorneys" id="attorneys" aria-labelledby="attorneys-h">
+  <div class="wrap att-grid">
+    <div class="att-copy">
+      <h2 id="attorneys-h">For attorneys</h2>
+      <p>Lastword is a tool your client configures: heirs and shares, chains, and the proof-of-life interval, working from the distribution their will or trust specifies. The contract executes that configuration. It does not interpret or amend the governing document. Whether it counts as an &#8220;online tool&#8221; under RUFADAA, or any state&#8217;s law, is a question for counsel; we make no such claim.</p>
+      <p>No person holds keys to the vault&#8217;s foreign-chain addresses, and the deployed code moves assets only as configured. The contract account has no full-access key, so nobody, its authors included, can change the code. The plan lives on-chain, so a fiduciary can read what was configured and the transactions that changed it.</p>
+      <p>Nothing on this page is legal advice. The clause is an illustration of the idea, not language to use.</p>
+      <p><a class="link" href="assets/attorney-one-pager.pdf" download>One-pager for counsel, PDF</a></p>
+    </div>
+    <aside class="clause" id="clause" aria-labelledby="clause-h">
+      <header class="clause-head">
+        <h3 id="clause-h">Sample trust clause</h3>
+        <p class="clause-tag">Illustration only. Not legal advice.</p>
+      </header>
+      <blockquote>
+        <p><span class="clause-title">Digital asset distribution tool.</span> The Settlor may configure an online tool known as Lastword (the &#8220;Vault&#8221;) to hold or distribute digital assets. The Trustee is authorized to rely on the distribution configured in the Vault as of the date of the Settlor&#8217;s incapacity or death, to the extent it is consistent with this instrument, and to access, manage, and transfer on-chain assets associated with the Vault as necessary to administer the trust. In the event of any inconsistency between the Vault&#8217;s configuration and this instrument, this instrument controls, and the Trustee may take such steps as are needed to give effect to it.</p>
+      </blockquote>
+      <footer class="clause-foot"><span>Initials</span><span>Date</span></footer>
+    </aside>
+  </div>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <h2 id="faq-h">Questions</h2>
+    <div class="faq-list">
+      <details><summary>What if I am alive but offline?</summary>
+        <p>Choose an interval and grace that suit your life: up to ten years between heartbeats, plus missed beats of grace. A guardian you name can pause the vault once per heartbeat cycle, for up to a length you set. A keeper can post to a Slack or Discord webhook the moment a beat is missed.</p></details>
+      <details><summary>What if I lose my phone, or someone takes it?</summary>
+        <p>The phone holds a pulse key and nothing else. A thief can only send heartbeats, which postpones settlement until you remove the key from your own account. A lost phone stops sending them, so pair a new one, or send a heartbeat from your wallet, before the grace runs out.</p></details>
+      <details><summary>What if my guardian turns against me, or disappears?</summary>
+        <p>A guardian can pause once per heartbeat cycle, for at most the length you set. A pause moves no funds, changes no heirs and touches no keys, but while it runs your agent cannot pay. Your next heartbeat ends the pause and allows one more, so a hostile guardian can delay settlement once and can keep switching your agent off until you remove them. A guardian who disappears changes nothing; the vault runs on your heartbeat alone.</p></details>
+      <details><summary>Can it be stopped once it starts?</summary>
+        <p>Until someone pokes the vault, one heartbeat from you restores it, however late. After the poke it cannot be stopped: the five steps run to the end. By design, the grace period is the cancel window, so choose a generous one.</p></details>
+      <details><summary>Is this a will?</summary>
+        <p>No. It is not a will or a trust. It executes the distribution your will or trust specifies, so configure it with your estate attorney and keep the two consistent.</p></details>
+      <details><summary>What is a heartbeat?</summary>
+        <p>A small signed message from your pulse key saying you are still here. Nothing happens while heartbeats keep arriving.</p></details>
+      <details><summary>Which chains?</summary>
+        <p>NEAR, Base, Monad and Solana, the last three through NEAR Chain Signatures; the demo uses Base Sepolia, Monad testnet and Solana devnet. Each foreign payout is a fixed amount from the vault&#8217;s derived address, which must hold the funds: NEAR&#8217;s MPC network signs it at settlement, and a keeper relays it and records its hash on the vault.</p></details>
+      <details><summary>Can my heirs see my balance?</summary>
+        <p>Yes. The heir page lists every vault that names the heir&#8217;s account, with the share set aside for them, while you are alive. NEAR is a public ledger, so the plan and balances in the contract are visible to anyone who looks.</p></details>
+      <details><summary>What does it cost?</summary>
+        <p>The hackathon version runs on testnet and is free.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="waitlist" id="waitlist" aria-labelledby="waitlist-h">
+  <div class="wrap wait-grid">
+    <div>
+      <h2 id="waitlist-h">Follow mainnet</h2>
+      <p>Mainnet has no date. It will be announced as a GitHub release; there is no mailing list.</p>
+    </div>
+    <div class="wait-cta">
+      <a class="btn" href="https://github.com/bigbenny1231/will-wallet/releases" rel="noopener">Watch releases on GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <p class="foot-brand"><!-- mark-foot -->
+<svg class="mark" width="24" height="24" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><circle class="r" cx="14" cy="16" r="12.5" stroke="#C8A96A" stroke-width="2"/><circle class="r" cx="14" cy="16" r="9.6" stroke="#C8A96A" stroke-width="0.9"/><path class="t" d="M6 17.5h3.6l1.8-8 2.4 14 1.8-9 1.4 3h6.6" stroke="#3DDC84" stroke-width="2"/><path class="f" d="M23.6 17.5H31" stroke="#EDE7DC" stroke-width="2"/></g></svg>
+<!-- /mark-foot --><span>Lastword</span></p>
+    <p class="disclaimer">Not a will. Not a custodian. Not legal advice. Configure it with your estate attorney.</p>
+    <ul class="foot-links">
+      <li><a href="https://github.com/bigbenny1231/will-wallet#readme">Docs</a></li>
+      <li><a href="#security">Security model</a></li>
+      <li><a href="#clause">Sample trust clause</a></li>
+      <li><a href="https://github.com/bigbenny1231/will-wallet/issues">Contact</a></li>
+      <li><a href="https://github.com/bigbenny1231/will-wallet" rel="noopener">GitHub</a></li>
+    </ul>
+    <p class="colophon">Built on NEAR Chain Signatures for the NEAR Hackathon, November 2026. Runs on NEAR testnet.</p>
+  </div>
+</footer>
+
+<script src="assets/pulse.js" defer></script>
+<script type="module" src="js/main.js?v=1ef878cb"></script>
+</body>
+</html>
